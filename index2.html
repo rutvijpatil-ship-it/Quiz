@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Quiz</title>
+</head>
+<body>
+
+    <form action="/grade" method="post">
+        <label for="username">Username:</label>
+        <input type="username" name="username" placeholder="Enter your username" required>
+        <p>Question 1: What is my favorite movie?</p>
+        <input type="radio" name="question1" value="Doomsday" required> Doomsday<br>
+        <input type="radio" name="question1" value="Endgame" required> Endgame<br>
+        <input type="radio" name="question1" value="Civil War" required> Civil War<br>
+        <p>Question 2: What is my favorite book series?</p>
+        <input type="radio" name="question2" value="Harry Potter" required> Harry Potter<br>
+        <input type="radio" name="question2" value="Percy Jackson" required> Percy Jackson<br>
+        <input type="radio" name="question2" value="A Good Girl's Guide to Murder" required> A Good Girl's Guide to Murder<br>
+        <p> Question 3: Which movie do I hate the most?</p>
+        <input type="radio" name="question3" value="Brave New World" required> Brave New World<br>
+        <input type="radio" name="question3" value="Quantumania" required> Quantumania<br>
+        <input type="radio" name="question3" value="Love And Thunder" required> Love And Thunder<br>
+        <p> Question 4: Which character do I hate the most? </p>
+        <input type="radio" name="question4" value="Riri Williams" required> Riri Williams<br>
+        <input type="radio" name="question4" value="Latverian Witches" required> Latverian Witches<br>
+        <input type="radio" name="question4" value="She-Hulk" required> She-Hulk<br>
+        <p> Final Question: Fill in the blank: Tony Stark built this in a cave. _ </p>
+         <input type="text" name="ironman" placeholder="_______" size="12" required>!
+        <button type="submit">Grade My Answers</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz Results</title>
+</head>
+<body>
+  <h2>Results for {{ username }}</h2>
+  <h3>You scored {{ score }} out of {{ total }}!</h3>
+
+  <ul>
+    {% for question, data in feedback.items() %}
+      <li>
+        <strong>{{ question.capitalize() }}:</strong> 
+        You answered "{{ data.your_answer }}" — 
+        {% if data.is_correct %}
+          Correct!
+        {% else %}
+          Wrong (Correct answer: {{ data.correct_answer }})
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+
+  <br>
+  <a href="/">Try Again</a>
+</body>
+</html>
